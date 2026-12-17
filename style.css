@@ -1,5 +1,5 @@
-@font-face { font-family: "Gaegu"; src: url("fonts/Gaegu-Regular.ttf") format("truetype"); font-weight: 400; font-display: swap; }
-@font-face { font-family: "Gaegu"; src: url("fonts/Gaegu-Bold.ttf") format("truetype"); font-weight: 700; font-display: swap; }
+@font-face { font-family: "Gaegu"; src: url("fonts/Gaegu-Regular.woff") format("woff"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Gaegu"; src: url("fonts/Gaegu-Bold.woff") format("woff"); font-weight: 700; font-display: swap; }
 
 :root {
   --night: #151A33;
@@ -130,7 +130,7 @@ section { padding: 50px 0; }
 .shots figcaption { text-align: center; font: 700 22px/1.2 var(--hand); margin-top: 16px; color: var(--ink); }
 
 .split { display: grid; grid-template-columns: 160px 1fr; gap: 28px; align-items: center; }
-.split img { width: 160px; }
+.split img { width: 160px; height: auto; }
 .split p { color: var(--ink-soft); margin: 0 0 10px; }
 .split p:last-child { margin-bottom: 0; }
 
@@ -147,7 +147,7 @@ section { padding: 50px 0; }
 .doc ul { padding-left: 1.2em; }
 .doc li { margin: .3em 0; }
 .doc .meta { color: var(--ink-soft); font-size: 15px; margin-top: -6px; }
-.doc .mascot-float { float: right; width: 130px; margin: -10px 0 10px 20px; }
+.doc .mascot-float { float: right; width: 130px; height: auto; margin: -10px 0 10px 20px; }
 .summary { background: rgba(143, 214, 168, .08); border-color: rgba(143, 214, 168, .4); }
 .summary h2 { margin-top: 0; font-size: 28px; }
 

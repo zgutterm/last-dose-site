@@ -3,19 +3,84 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Last Dose: a shared medicine log for sick kids</title>
-  <meta name="description" content="Last Dose is a shared log of kids' medicine for sick season: what was the last dose, who gave it, and when the next one is OK. For parents, grandparents and sitters on iPhone.">
+  <title>Last Dose: Kids Medicine Tracker & Dose Log for iPhone</title>
+  <meta name="description" content="A free kids' medicine tracker for iPhone. Log acetaminophen (Tylenol) and ibuprofen (Motrin, Advil), see when the next dose is OK, and share with caregivers.">
+  <link rel="canonical" href="https://zgutterm.github.io/last-dose-site/">
+  <meta name="robots" content="index, follow, max-image-preview:large">
   <meta name="theme-color" content="#151A33">
-  <meta property="og:title" content="Last Dose">
-  <meta property="og:description" content="What was the last dose, who gave it, and when is the next one OK. A shared medicine log for sick kids.">
-  <meta property="og:image" content="img/app-icon.png">
-  <link rel="icon" href="img/favicon.png">
+  <meta name="color-scheme" content="dark">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Last Dose">
+  <meta property="og:url" content="https://zgutterm.github.io/last-dose-site/">
+  <meta property="og:title" content="Last Dose: Kids Medicine Tracker & Dose Log for iPhone">
+  <meta property="og:description" content="A free kids' medicine tracker for iPhone. Log acetaminophen (Tylenol) and ibuprofen (Motrin, Advil), see when the next dose is OK, and share with caregivers.">
+  <meta property="og:image" content="https://zgutterm.github.io/last-dose-site/img/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="The Last Dose moon mascot waving next to the words: Who gave the last dose?">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Last Dose: Kids Medicine Tracker & Dose Log for iPhone">
+  <meta name="twitter:description" content="A free kids' medicine tracker for iPhone. Log acetaminophen (Tylenol) and ibuprofen (Motrin, Advil), see when the next dose is OK, and share with caregivers.">
+  <meta name="twitter:image" content="https://zgutterm.github.io/last-dose-site/img/og-image.jpg">
+  <link rel="icon" href="img/favicon.png" type="image/png">
   <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+  <link rel="preload" href="fonts/Gaegu-Bold.woff" as="font" type="font/woff" crossorigin>
   <link rel="stylesheet" href="style.css">
+  <meta name="apple-itunes-app" content="app-id=6842615231">
+  <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://zgutterm.github.io/last-dose-site/#website",
+        "url": "https://zgutterm.github.io/last-dose-site/",
+        "name": "Last Dose",
+        "inLanguage": "en-US"
+      },
+      {
+        "@type": "MobileApplication",
+        "@id": "https://zgutterm.github.io/last-dose-site/#app",
+        "name": "Last Dose: Kids Med Log",
+        "alternateName": "Last Dose",
+        "url": "https://zgutterm.github.io/last-dose-site/",
+        "image": "https://zgutterm.github.io/last-dose-site/img/app-icon.png",
+        "screenshot": [
+          "https://zgutterm.github.io/last-dose-site/img/shot-home.jpg",
+          "https://zgutterm.github.io/last-dose-site/img/shot-log.jpg",
+          "https://zgutterm.github.io/last-dose-site/img/shot-history.jpg"
+        ],
+        "description": "A shared medicine log for sick kids. See what your kid last had, who gave it, and when the next dose is OK, on every caregiver's iPhone.",
+        "operatingSystem": "iOS 26 or later",
+        "applicationCategory": "MedicalApplication",
+        "applicationSubCategory": "Medicine tracker",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "author": {
+          "@type": "Person",
+          "name": "Zach Gutterman"
+        },
+        "featureList": [
+          "Countdown to the next OK dose time for each medicine",
+          "Count against the 24-hour maximum",
+          "Shared with other caregivers through iCloud",
+          "Too-soon and double-dose warnings",
+          "Temperature and symptom log",
+          "Home Screen and Lock Screen widgets",
+          "Live Activity countdown"
+        ]
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
   <header class="wrap top">
-    <a class="brand" href="./"><img src="img/app-icon.png" alt=""><span>Last Dose</span></a>
+    <a class="brand" href="./"><img src="img/app-icon.webp" alt="" width="40" height="40"><span>Last Dose</span></a>
     <nav>
       <a href="support.html">Support</a>
       <a href="privacy.html">Privacy</a>
@@ -26,7 +91,7 @@
     <section class="wrap hero">
       <div>
         <h1>Who gave the last dose?</h1>
-        <p class="lede">A shared medicine log for sick season. See <strong>what your kid last had, who gave it, and when the next dose is OK</strong>, on every caregiver's iPhone.</p>
+        <p class="lede">A shared kids' medicine tracker for sick season. See <strong>what your kid last had, who gave it, and when the next dose is OK</strong>, on every caregiver's iPhone.</p>
         <div class="cta">
           <!-- Swap for the App Store badge and link once the app is live. -->
           <span class="badge soon">Coming soon to the App Store</span>
@@ -34,7 +99,7 @@
         </div>
       </div>
       <div class="hero-art">
-        <img class="hero-moon" src="img/mascot-welcome.png" alt="The Last Dose moon mascot, waving in a nightcap" width="500" height="500">
+        <img class="hero-moon" src="img/mascot-welcome.webp" fetchpriority="high" alt="The Last Dose moon mascot, waving in a nightcap" width="500" height="500">
       </div>
     </section>
 
@@ -45,32 +110,32 @@
       </div>
       <div class="features">
         <div class="card feature">
-          <img src="img/icon-clock.png" alt="">
+          <img src="img/icon-clock.webp" alt="" width="52" height="52" loading="lazy">
           <h3>When it's OK again</h3>
-          <p>A countdown to the next OK time for each medicine, and a count against the 24-hour maximum.</p>
+          <p>A countdown to the next OK time for acetaminophen (Tylenol), ibuprofen (Motrin, Advil) or your own medicines, and a count against the 24-hour maximum.</p>
         </div>
         <div class="card feature">
-          <img src="img/icon-invite.png" alt="">
+          <img src="img/icon-invite.webp" alt="" width="52" height="52" loading="lazy">
           <h3>Shared with family</h3>
           <p>Invite the other parent, a grandparent or a sitter. Doses sync through iCloud. No account to create.</p>
         </div>
         <div class="card feature">
-          <img src="img/icon-warning.png" alt="">
+          <img src="img/icon-warning.webp" alt="" width="52" height="52" loading="lazy">
           <h3>Too-soon warnings</h3>
           <p>A heads-up before logging a dose that's too soon or over the daily max, and an alert if two people dose at once.</p>
         </div>
         <div class="card feature">
-          <img src="img/icon-thermometer.png" alt="">
+          <img src="img/icon-thermometer.webp" alt="" width="52" height="52" loading="lazy">
           <h3>Temps and notes</h3>
           <p>Log temperatures and symptoms next to the doses, then share a plain-text summary with your pediatrician.</p>
         </div>
         <div class="card feature">
-          <img src="img/icon-bell.png" alt="">
+          <img src="img/icon-bell.webp" alt="" width="52" height="52" loading="lazy">
           <h3>Widgets and reminders</h3>
           <p>Home and Lock Screen widgets per kid, a Live Activity countdown, and a reminder when the next dose is OK.</p>
         </div>
         <div class="card feature">
-          <img src="img/icon-timeline.png" alt="">
+          <img src="img/icon-timeline.webp" alt="" width="52" height="52" loading="lazy">
           <h3>Sick spells, sorted</h3>
           <p>Nothing to tidy between illnesses. History groups each cold or fever into its own sick spell.</p>
         </div>
@@ -96,7 +161,7 @@
 
     <section class="wrap narrow">
       <div class="card split">
-        <img src="img/mascot-sleepy.png" alt="">
+        <img src="img/mascot-sleepy.webp" alt="" width="160" height="160" loading="lazy">
         <div>
           <h3>Your data stays yours</h3>
           <p>Last Dose has no servers, no ads, no analytics and no tracking. Your log lives on your iPhone and in your own iCloud, shared only with the caregivers you invite.</p>

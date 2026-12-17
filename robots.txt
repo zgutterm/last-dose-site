@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://zgutterm.github.io/last-dose-site/sitemap.xml
